@@ -1,6 +1,6 @@
 {
-  "summary":  "Implementation plan for cross-browser light/dark adaptive BRASA favicon with PNG fallbacks and footer commercial email contact with mailto and copy-to-clipboard action.",
-  "updatedAt":  "2026-11-18T21:57:13.377252136Z",
-  "requestFeedback":  true,
-  "userFacing":  true
+  "summary": "Implementation plan for adding the Falar no WhatsApp contact redirect link (https://links.brasadrones.com.br/contato-raga) with a discreet icon below the email in the left footer column.",
+  "updatedAt": "2026-11-30T20:53:29.431334112Z",
+  "requestFeedback": true,
+  "userFacing": true
 }

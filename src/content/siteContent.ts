@@ -110,6 +110,10 @@ export const siteContent = {
 
   footer: {
     contactEmail: 'contato@brasadrones.com.br',
+    whatsapp: {
+      label: 'Falar no WhatsApp',
+      url: 'https://links.brasadrones.com.br/contato-raga',
+    },
     navHeader: 'NAVEGAÇÃO',
     socialHeader: 'REDES SOCIAIS',
     socialLinks: [
